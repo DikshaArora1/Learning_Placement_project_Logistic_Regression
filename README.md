@@ -1,0 +1,1 @@
+This repository demonstrates the essential steps followed in a standard machine learning workflow, including data preprocessing, model building, evaluation, and optimization. I am currently in the learning phase, and this work is inspired by the CampusX YouTube channel.
